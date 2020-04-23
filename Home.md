@@ -7,6 +7,10 @@ The application is very simple to use. When the user open our application you fi
 
 
 
-When the user selects the button 'top 5 movies of 2019' they are brought here. A list of movies rated by IMDB are shown with the plot to give you an insight to these highly rated films. 
+When the user selects the button '_top 5 movies of 2019_' they are brought here. A list of movies rated by IMDB are shown with the plot to give you an insight to these highly rated films. 
 ![](https://github.com/Cory53412/G00376678/blob/master/images/top5.PNG)
+
+Similarly like '_top 5 movies of 2019_' we have same functionality weh  you select '_top 5 movies of the decade_'.
+
+
 
