@@ -12,7 +12,8 @@ When the user selects the button '_top 5 movies of 2019_' they are brought here.
 ![](https://github.com/Cory53412/G00376678/blob/master/src/images/top5.PNG)
 
 ## Top 5 Movies Of The Decade
-Similarly like '_top 5 movies of 2019_' we have same functionality weh  you select '_top 5 movies of the decade_'.
+Similarly like '_top 5 movies of 2019_' we have same functionality when you select '_top 5 movies of the decade_'.
+
 ![](https://github.com/Cory53412/G00376678/blob/master/src/images/top5decade.PNG)
 
 ## Feedback
@@ -21,5 +22,6 @@ Then we have a feedback button. This is optional for the user but their feedback
 
 ##Random feature
 The random feature of our application shows you your exact location wherever you are! This design feature was made just to add something different to the apps features and make it stand out from others. A second feature was added which enables you to chaage your background mode to dark.
+
 ![](https://github.com/Cory53412/G00376678/blob/master/src/images/plugins.PNG)
 
