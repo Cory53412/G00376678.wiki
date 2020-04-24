@@ -23,8 +23,9 @@ Similarly like '_top 5 movies of 2019_' we have same functionality when you sele
 Then we have a feedback button. This is optional for the user but their feedback is greatly appreciated as it helps us gather data for our app so we can improve its features. Three options are presented, poor, good and very good. Once you have selected your choice press save where you will then be brought back to the home page.
 ![](https://github.com/Cory53412/G00376678/blob/master/src/app/images/feedback.PNG)
 
-##Random feature
-The random feature of our application shows you your exact location wherever you are!All it takes is one click. This design feature was made just to add something different to the apps features and make it stand out from others. A second feature was added which enables you to change your background mode to dark or back to light.
+## Random Feature
+
+The random feature of our application shows you your exact location wherever you are!All it takes is one click. This design feature was made just to add something different to the apps features and make it stand out from others. A second feature was added which enables you to change your background mode to dark or back to light for whatever youre prefernece may be.
 
 ![](https://github.com/Cory53412/G00376678/blob/master/src/images/plugins.PNG)
 
