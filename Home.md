@@ -1,7 +1,7 @@
 # **Welcome to your Movie Database!**
 ***
 
-The movieDB is a free application which presents to you a selection of the top movies of 2019 and the last decade helping you find a movie quickly and efficiently.
+The movieDB is a free application which presents to you a selection of the top movies of 2019 and of the last decade.You no longer need to search for a worthy movie anymore! Just download our app and we can guarantee helping you find a movie quickly and efficiently.
 
 ## Home Page
 The application is very simple to use. When the user open our application you find yourself on our home page where they will see four different buttons. These are '_top 5 movies of 2019_', '_top 5 movies of the decade_', '_random feature_' and '_feedback_' buttons. In the lower left hand corner the user will see a small label that presents the rating you have kindly given to our website.
